@@ -1,0 +1,12 @@
+review_id,user_id,review_text,rating
+1,u101,Very good product,5
+2,u102,Excellent quality and fast delivery,5
+3,u103,Bad,1
+4,u104,Worst product ever dont buy,1
+5,u105,Good,5
+6,u106,Average quality but okay for price,3
+7,u107,,4
+8,u108,Not satisfied with the product,2
+9,u109,Awesome,5
+10,u110,Value for money and decent performance,4
+11,u108,satisfied,3
